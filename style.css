@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #0f172a; /* dark background */
+    color: #e5e7eb;
+    padding: 20px;
+}
+
+#coins {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+#coins > div {
+    background: #1e293b;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#coins > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.4);
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #38bdf8;
+}
+
+h3 {
+    font-size: 22px;
+    margin-bottom: 6px;
+    color: #22c55e;
+}
+
+p {
+    font-size: 14px;
+    color: #facc15;
+}
